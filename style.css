@@ -1,4 +1,4 @@
-/* General body */
+
 body {
     background: linear-gradient(135deg, #eeabe4);
     display: flex;
@@ -10,7 +10,7 @@ body {
     color: #fff;
 }
 
-/* Player card */
+
 .player {
     background: #f0dff4;
     width: 350px;
@@ -23,7 +23,7 @@ body {
     align-items: center;
 }
 
-/* Album cover */
+
 .cover {
     width: 280px;
     height: 280px;
@@ -39,7 +39,7 @@ body {
     text-align: center;
 }
 
-/* Cover text */
+
 .cover-content h3 {
     margin: 0;
     font-size: 20px;
@@ -52,7 +52,7 @@ body {
     font-weight: bold;
 }
 
-/* Song title and artist */
+
 h2 {
     margin: 15px 0 7px;
     font-size: 30px;
@@ -64,7 +64,7 @@ p {
     color: hsl(200, 23%, 95%);
 }
 
-/* Audio controls */
+
 audio {
     width: 100%;
     outline: none;
